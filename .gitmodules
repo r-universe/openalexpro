@@ -18,6 +18,11 @@
 	path = openalexSnowball
 	url = https://github.com/openalexPro/openalexSnowball
 	branch = main
+[submodule "openalexStandard"]
+	path = openalexStandard
+	url = https://github.com/openalexPro/openalexPro_Ecosystem
+	branch = main
+	subdir = pkg/openalexStandard
 [submodule "openalexVectorComp"]
 	path = openalexVectorComp
 	url = https://github.com/openalexPro/openalexVectorComp
