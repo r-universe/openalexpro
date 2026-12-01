@@ -2,6 +2,10 @@
 	path = .registry
 	url = https://github.com/openalexpro/openalexpro.r-universe.dev
 	branch = HEAD
+[submodule "openalexAPI"]
+	path = openalexAPI
+	url = https://github.com/openalexPro/openalexAPI
+	branch = main
 [submodule "openalexConvert"]
 	path = openalexConvert
 	url = https://github.com/openalexPro/openalexConvert
