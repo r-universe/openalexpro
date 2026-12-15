@@ -10,6 +10,10 @@
 	path = openalexConvert
 	url = https://github.com/openalexPro/openalexConvert
 	branch = main
+[submodule "openalexEcosystemCore"]
+	path = openalexEcosystemCore
+	url = https://github.com/openalexPro/openalexEcosystemCore
+	branch = main
 [submodule "openalexPro"]
 	path = openalexPro
 	url = https://github.com/openalexPro/openalexPro
@@ -22,11 +26,6 @@
 	path = openalexSnowball
 	url = https://github.com/openalexPro/openalexSnowball
 	branch = main
-[submodule "openalexStandard"]
-	path = openalexStandard
-	url = https://github.com/openalexPro/openalexPro_Ecosystem
-	branch = main
-	subdir = pkg/openalexStandard
 [submodule "openalexVectorComp"]
 	path = openalexVectorComp
 	url = https://github.com/openalexPro/openalexVectorComp
